@@ -8,6 +8,7 @@ MATRIX_PATH = BASE_DIR / "matrix.csv"
 EDGES_PATH = BASE_DIR / "edges.csv"
 REPORT_PATH = BASE_DIR / "result.md"
 SVG_PATH = BASE_DIR / "graph.svg"
+FLOW_TYPES = {"данные", "материалы", "команды", "деньги", "люди"}
 
 
 def read_matrix(path):
@@ -38,12 +39,27 @@ def read_matrix(path):
 def read_edges(path):
     with path.open(encoding="utf-8", newline="") as file:
         edges = list(csv.DictReader(file))
-    return [(row["source"].strip(), row["target"].strip(), row["flow"].strip())
-            for row in edges]
+    result = []
+    for row in edges:
+        flow = row["flow"].strip().lower()
+        if flow not in FLOW_TYPES:
+            raise ValueError(
+                f"Недопустимый тип потока {flow!r}; ожидается один из: "
+                f"{', '.join(sorted(FLOW_TYPES))}"
+            )
+        result.append((row["source"].strip(), row["target"].strip(), flow))
+    return result
 
 
 def validate(names, matrix, edges):
     edge_set = {(source, target) for source, target, _ in edges}
+    if len(edge_set) != len(edges):
+        raise ValueError("В edges.csv повторяются связи между вершинами")
+    unknown_nodes = sorted(
+        {node for source, target, _ in edges for node in (source, target)} - set(names)
+    )
+    if unknown_nodes:
+        raise ValueError(f"В edges.csv указаны неизвестные вершины: {unknown_nodes}")
     matrix_set = {
         (source, target)
         for source in names
@@ -199,7 +215,8 @@ def main():
         "## Система",
         "",
         "Региональная цепочка поставок: поставщик → склад → производство/магазин "
-        "→ клиенты. Смысл системы: клиент получает товар.",
+        "→ клиенты. Вершины — элементы системы, ориентированные рёбра — связи "
+        "между ними; у каждого ребра указан тип проходящего потока.",
         "",
         "## Матрица смежности",
         "",
@@ -220,6 +237,19 @@ def main():
             f"| {name} | {indegrees[name]} | {outdegrees[name]} | "
             f"{indegrees[name] + outdegrees[name]} |"
         )
+
+    lines.extend([
+        "",
+        "## Связи и потоки",
+        "",
+        "Допустимые типы потока: данные, материалы, команды, деньги и люди. "
+        "В текущей схеме поток людей не задан.",
+        "",
+        "| Откуда | Куда | Поток |",
+        "|---|---|---|",
+    ])
+    for source, target, flow in edges:
+        lines.append(f"| {source} | {target} | {flow} |")
 
     lines.extend([
         "",

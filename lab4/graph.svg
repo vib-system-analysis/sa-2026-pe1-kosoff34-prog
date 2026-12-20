@@ -8,25 +8,25 @@
 <path class="edge" d="M 317.6,221.2 C 370,180 390,180 420,140"/>
 <text class="label" x="378.2" y="182.9" text-anchor="middle">материалы</text>
 <path class="edge" d="M 317.6,258.8 L 438.9,319.4"/>
-<text class="label" x="378.2" y="281.1" text-anchor="middle">товары</text>
+<text class="label" x="378.2" y="281.1" text-anchor="middle">материалы</text>
 <path class="edge" d="M 320.7,250.2 L 635.4,328.8"/>
-<text class="label" x="478.1" y="281.5" text-anchor="middle">товары</text>
+<text class="label" x="478.1" y="281.5" text-anchor="middle">материалы</text>
 <path class="edge" d="M 280.0,282.0 L 280.0,374.0"/>
-<text class="label" x="280.0" y="320.0" text-anchor="middle">учёт товаров</text>
+<text class="label" x="280.0" y="320.0" text-anchor="middle">данные</text>
 <path class="edge" d="M 321.5,233.8 L 634.5,186.8"/>
-<text class="label" x="478.0" y="202.3" text-anchor="middle">оплата услуг</text>
+<text class="label" x="478.0" y="202.3" text-anchor="middle">команды</text>
 <path class="edge" d="M 442.4,158.8 C 370,180 390,180 420,140"/>
-<text class="label" x="381.8" y="181.1" text-anchor="middle">готовая продукция</text>
+<text class="label" x="381.8" y="181.1" text-anchor="middle">материалы</text>
 <path class="edge" d="M 455.6,174.2 L 306.7,382.6"/>
-<text class="label" x="381.2" y="270.4" text-anchor="middle">данные о себестоимости</text>
+<text class="label" x="381.2" y="270.4" text-anchor="middle">данные</text>
 <path class="edge" d="M 522.0,340.0 L 634.0,340.0"/>
-<text class="label" x="578.0" y="332.0" text-anchor="middle">товары</text>
+<text class="label" x="578.0" y="332.0" text-anchor="middle">материалы</text>
 <path class="edge" d="M 441.0,355.6 L 322.7,402.9"/>
-<text class="label" x="381.9" y="371.3" text-anchor="middle">деньги</text>
+<text class="label" x="381.9" y="371.3" text-anchor="middle">данные</text>
 <path class="edge" d="M 512.8,313.8 L 644.1,208.7"/>
-<text class="label" x="578.4" y="253.2" text-anchor="middle">оплата услуг</text>
+<text class="label" x="578.4" y="253.2" text-anchor="middle">команды</text>
 <path class="edge" d="M 639.3,329.8 L 324.6,251.2"/>
-<text class="label" x="481.9" y="282.5" text-anchor="middle">деньги</text>
+<text class="label" x="481.9" y="282.5" text-anchor="middle">данные</text>
 <path class="edge" d="M 638.0,340.0 L 526.0,340.0"/>
 <text class="label" x="582.0" y="332.0" text-anchor="middle">деньги</text>
 <path class="edge" d="M 248.8,391.9 L 114.2,270.8"/>
@@ -36,9 +36,9 @@
 <path class="edge" d="M 304.4,385.8 L 453.3,177.4"/>
 <text class="label" x="378.8" y="273.6" text-anchor="middle">деньги</text>
 <path class="edge" d="M 638.5,186.2 L 325.5,233.2"/>
-<text class="label" x="482.0" y="201.7" text-anchor="middle">логистика</text>
+<text class="label" x="482.0" y="201.7" text-anchor="middle">материалы</text>
 <path class="edge" d="M 647.2,206.2 L 515.9,311.3"/>
-<text class="label" x="581.6" y="250.8" text-anchor="middle">логистика</text>
+<text class="label" x="581.6" y="250.8" text-anchor="middle">материалы</text>
 <ellipse class="node" cx="80" cy="240" rx="58" ry="34"/><text class="nodeText" x="80" y="245">Поставщик</text>
 <ellipse class="critical" cx="280" cy="240" rx="58" ry="34"/><text class="nodeText" x="280" y="245">Склад</text>
 <ellipse class="node" cx="480" cy="140" rx="58" ry="34"/><text class="nodeText" x="480" y="145">Производство</text>
