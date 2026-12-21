@@ -30,7 +30,7 @@
 <ellipse class="node" cx="95" cy="140" rx="72" ry="38"/><text class="nodeText" x="95" y="145">Договор</text>
 <ellipse class="node" cx="95" cy="390" rx="72" ry="38"/><text class="nodeText" x="95" y="395">Владелец</text>
 <ellipse class="node" cx="285" cy="265" rx="72" ry="38"/><text class="nodeText" x="285" y="270">Портал</text>
-<ellipse class="node" cx="465" cy="140" rx="72" ry="38"/><text class="nodeText" x="465" y="145">OCR</text>
+<ellipse class="node" cx="465" cy="140" rx="72" ry="38"/><text class="nodeText" x="465" y="145">Распознавание</text>
 <ellipse class="critical" cx="655" cy="140" rx="72" ry="38"/><text class="nodeText" x="655" y="145">Нейросеть</text>
 <ellipse class="node" cx="465" cy="390" rx="72" ry="38"/><text class="nodeText" x="465" y="395">База знаний</text>
 <ellipse class="node" cx="840" cy="140" rx="72" ry="38"/><text class="nodeText" x="840" y="145">Юрист</text>
