@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="540" viewBox="0 0 1160 540">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#4b5563"/></marker></defs>
+<rect width="1160" height="540" fill="#ffffff"/>
+<style>.edge{stroke:#4b5563;stroke-width:1.6;fill:none;marker-end:url(#arrow)} .label{font:12px sans-serif;fill:#374151} .node{fill:#dbeafe;stroke:#1d4ed8;stroke-width:2} .critical{fill:#fee2e2;stroke:#dc2626;stroke-width:3} .nodeText{font:bold 14px sans-serif;text-anchor:middle;fill:#111827}</style>
+<path class="edge" d="M 130.1,163.1 L 246.6,239.7"/>
+<text class="label" x="188.3" y="193.4" text-anchor="middle">материалы</text>
+<path class="edge" d="M 130.1,366.9 L 246.6,290.3"/>
+<text class="label" x="188.3" y="320.6" text-anchor="middle">команды</text>
+<path class="edge" d="M 319.5,241.0 L 427.2,166.2"/>
+<text class="label" x="373.4" y="195.6" text-anchor="middle">материалы</text>
+<path class="edge" d="M 325.3,277.0 L 795.9,416.9"/>
+<text class="label" x="560.6" y="338.9" text-anchor="middle">данные</text>
+<path class="edge" d="M 507.0,140.0 L 609.0,140.0"/>
+<text class="label" x="558.0" y="132.0" text-anchor="middle">данные</text>
+<path class="edge" d="M 498.2,165.7 L 803.6,401.9"/>
+<text class="label" x="650.9" y="275.8" text-anchor="middle">данные</text>
+<path class="edge" d="M 697.0,140.0 L 794.0,140.0"/>
+<text class="label" x="745.5" y="132.0" text-anchor="middle">данные</text>
+<path class="edge" d="M 677.6,175.4 L 815.3,391.2"/>
+<text class="label" x="746.4" y="275.3" text-anchor="middle">данные</text>
+<path class="edge" d="M 490.4,356.6 L 627.2,176.6"/>
+<text class="label" x="558.8" y="258.6" text-anchor="middle">данные</text>
+<path class="edge" d="M 874.5,164.0 L 982.2,238.8"/>
+<text class="label" x="928.4" y="193.4" text-anchor="middle">данные</text>
+<path class="edge" d="M 840.0,182.0 L 840.0,384.0"/>
+<text class="label" x="840.0" y="275.0" text-anchor="middle">данные</text>
+<path class="edge" d="M 989.0,293.4 L 873.9,398.9"/>
+<text class="label" x="931.5" y="338.1" text-anchor="middle">данные</text>
+<ellipse class="node" cx="95" cy="140" rx="72" ry="38"/><text class="nodeText" x="95" y="145">Договор</text>
+<ellipse class="node" cx="95" cy="390" rx="72" ry="38"/><text class="nodeText" x="95" y="395">Владелец</text>
+<ellipse class="node" cx="285" cy="265" rx="72" ry="38"/><text class="nodeText" x="285" y="270">Портал</text>
+<ellipse class="node" cx="465" cy="140" rx="72" ry="38"/><text class="nodeText" x="465" y="145">Распознавание</text>
+<ellipse class="critical" cx="655" cy="140" rx="72" ry="38"/><text class="nodeText" x="655" y="145">Нейросеть</text>
+<ellipse class="node" cx="465" cy="390" rx="72" ry="38"/><text class="nodeText" x="465" y="395">База знаний</text>
+<ellipse class="node" cx="840" cy="140" rx="72" ry="38"/><text class="nodeText" x="840" y="145">Юрист</text>
+<ellipse class="node" cx="1020" cy="265" rx="72" ry="38"/><text class="nodeText" x="1020" y="270">Заключение</text>
+<ellipse class="node" cx="840" cy="430" rx="72" ry="38"/><text class="nodeText" x="840" y="435">Архив</text>
+</svg>
